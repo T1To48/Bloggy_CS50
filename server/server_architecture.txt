@@ -1,0 +1,25 @@
+my_flask_api/
+│
+├── app/
+│   ├── config                   # Configuration for dev, prod, etc.
+│   ├── db/
+│   │   ├── __init__.py
+│   │   └── setup.py                # Create and seed SQLite database
+│   ├── users/
+│   │   ├── __init__.py             # Blueprint definition
+│   │   ├── routes.py               # Routes and endpoints
+│   │   ├── tables.py              # Marshmallow tables
+│   │   └── helpers.py              # Helper functions (e.g. hashing, validation)
+│   ├── posts/
+│   │   ├── __init__.py
+│   │   ├── routes.py
+│   │   ├── tables.py
+│   │   └── helpers.py
+│   └── utils/
+│       ├── __init__.py
+│       └── auth.py                # JWT token utils or decorators
+│
+│
+├── app.py                          # Entry point
+├── requirements.txt
+└── README.md
